@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Saathi · Guntur Constituency Office</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          display: ['Fraunces', 'serif'],
+          sans:    ['"DM Sans"', 'sans-serif'],
+          mono:    ['"JetBrains Mono"', 'monospace'],
+        },
+        colors: {
+          ink:     '#211A10',
+          paper:   '#FFF9EA',
+          cream:   '#F7E9BF',
+          rust:    '#B7791F',
+          rustlt:  '#D69E2E',
+          teal:    '#2F5D50',
+          teallt:  '#47796C',
+          sage:    '#8A7A43',
+          dust:    '#D6C38D',
+          muted:   '#74633A',
+        },
+      },
+    },
+  };
+</script>
+<script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<style>
+  body {
+    background: #FFF9EA;
+    font-family: 'DM Sans', sans-serif;
+    color: #1a1a1a;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* Custom scrollbar */
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #d8c486; border-radius: 4px; }
+  ::-webkit-scrollbar-thumb:hover { background: #b99b48; }
+  
+  /* Side panel slide animation */
+  .panel-enter { transform: translateX(100%); }
+  .panel-enter-active { transform: translateX(0); transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1); }
+  .panel-exit { transform: translateX(0); }
+  .panel-exit-active { transform: translateX(100%); transition: transform 220ms ease-in; }
+  
+  /* Fade in for sections */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .fade-up { animation: fadeUp 380ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+  
+  /* Score pill pulse */
+  @keyframes subtlePulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(200, 84, 30, 0.15); }
+    50% { box-shadow: 0 0 0 4px rgba(200, 84, 30, 0); }
+  }
+  .pulse-high { animation: subtlePulse 2.5s infinite; }
+  
+  /* Phone frame */
+  .phone-frame {
+    width: 320px;
+    height: 640px;
+    border: 12px solid #1a1a1a;
+    border-radius: 36px;
+    box-shadow: 0 24px 48px -8px rgba(0,0,0,0.18), 0 0 0 1px rgba(0,0,0,0.04);
+    overflow: hidden;
+    position: relative;
+  }
+  .phone-frame::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 50%;
+    transform: translateX(-50%);
+    width: 100px; height: 22px;
+    background: #1a1a1a;
+    border-radius: 0 0 12px 12px;
+    z-index: 10;
+  }
+  
+  /* Data JSON gets injected here */
+</style>
+</head>
+<body>
+<div id="root"></div>
+
+<script type="application/json" id="dashboard-data">
+__DATA_PLACEHOLDER__
+</script>
+
+<script type="text/babel" data-presets="react">
+  __APP_PLACEHOLDER__
+</script>
+</body>
+</html>

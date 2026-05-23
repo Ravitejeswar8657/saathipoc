@@ -1,0 +1,9 @@
+services:
+  saathi:
+    image: python:3.12-alpine
+    working_dir: /app
+    command: python -m http.server 8000 --bind 0.0.0.0
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./saathi:/app:ro

@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Saathi Final Solution - AI Assisted Constituency Engagement System</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 16mm 18mm 16mm;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #1f2933;
+      background: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.45;
+    }
+    h1, h2, h3 {
+      margin: 0;
+      color: #111827;
+      line-height: 1.15;
+    }
+    h1 {
+      font-size: 28pt;
+      letter-spacing: -0.2pt;
+    }
+    h2 {
+      margin-top: 18pt;
+      padding-top: 8pt;
+      border-top: 1px solid #d7dee8;
+      font-size: 17pt;
+    }
+    h3 {
+      margin-top: 12pt;
+      font-size: 12.5pt;
+      color: #314151;
+    }
+    p { margin: 6pt 0; }
+    ul, ol { margin: 6pt 0 8pt 18pt; padding: 0; }
+    li { margin: 3pt 0; }
+    .cover {
+      min-height: 257mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      padding-top: 12mm;
+      padding-bottom: 8mm;
+    }
+    .eyebrow {
+      color: #a53f1c;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.1pt;
+      font-size: 9pt;
+    }
+    .subtitle {
+      margin-top: 10pt;
+      max-width: 156mm;
+      font-size: 13pt;
+      color: #4b5563;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8pt;
+      margin-top: 20pt;
+    }
+    .metric, .callout, .box {
+      border: 1px solid #d7dee8;
+      background: #f8fafc;
+      border-radius: 6pt;
+      padding: 9pt;
+    }
+    .metric strong {
+      display: block;
+      color: #a53f1c;
+      font-size: 18pt;
+      line-height: 1;
+      margin-bottom: 4pt;
+    }
+    .metric span {
+      color: #526171;
+      font-size: 9pt;
+    }
+    .callout {
+      border-left: 4pt solid #a53f1c;
+      background: #fff7ed;
+      margin: 10pt 0;
+    }
+    .callout strong {
+      color: #7c2d12;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8pt 0 10pt;
+      page-break-inside: avoid;
+    }
+    th {
+      background: #edf2f7;
+      color: #243242;
+      text-align: left;
+      font-weight: 700;
+      font-size: 9pt;
+      padding: 6pt;
+      border: 1px solid #d7dee8;
+      vertical-align: top;
+    }
+    td {
+      padding: 6pt;
+      border: 1px solid #d7dee8;
+      vertical-align: top;
+      font-size: 9.2pt;
+    }
+    .small { font-size: 9pt; color: #526171; }
+    .formula {
+      font-family: "Courier New", monospace;
+      background: #111827;
+      color: #f9fafb;
+      border-radius: 6pt;
+      padding: 9pt;
+      margin: 8pt 0;
+      font-size: 8.6pt;
+      line-height: 1.45;
+      white-space: pre-wrap;
+    }
+    .prompt {
+      font-family: "Courier New", monospace;
+      background: #f8fafc;
+      border: 1px solid #d7dee8;
+      border-radius: 6pt;
+      padding: 8pt;
+      margin: 7pt 0;
+      font-size: 8.4pt;
+      white-space: pre-wrap;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10pt;
+    }
+    .page-break { page-break-before: always; }
+    .footer-note {
+      margin-top: 16pt;
+      padding-top: 8pt;
+      border-top: 1px solid #d7dee8;
+      color: #667085;
+      font-size: 8.5pt;
+    }
+    .tag {
+      display: inline-block;
+      padding: 2pt 5pt;
+      border-radius: 999px;
+      background: #eef6f4;
+      color: #0f766e;
+      font-size: 8pt;
+      font-weight: 700;
+      margin-right: 3pt;
+      white-space: nowrap;
+    }
+    .toc {
+      margin-top: 18pt;
+      columns: 2;
+      column-gap: 18pt;
+    }
+    .toc div {
+      break-inside: avoid;
+      margin: 0 0 7pt;
+      font-size: 10pt;
+    }
+  </style>
+</head>
+<body>
+  <section class="cover">
+    <div>
+      <div class="eyebrow">Final Solution Document</div>
+      <h1>Saathi: AI-Assisted Constituency Engagement System</h1>
+      <p class="subtitle">
+        A strategy-first operating model for helping an MP stay meaningfully connected with
+        30,000 important constituency contacts while spending only 20 political engagement
+        hours per week.
+      </p>
+      <div class="meta-grid">
+        <div class="metric"><strong>15L</strong><span>approx. voters in the parliamentary constituency</span></div>
+        <div class="metric"><strong>30K</strong><span>managed political, civic, booth, community, and issue contacts</span></div>
+        <div class="metric"><strong>20h</strong><span>weekly MP attention budget to be allocated deliberately</span></div>
+      </div>
+      <div class="callout">
+        <strong>Core thesis:</strong> the scarce resource is not data or software. It is the MP's attention.
+        Saathi turns noisy constituency signals into a disciplined weekly political operating rhythm:
+        who to meet, why now, what to ask, what to promise, what not to automate, and how the office
+        closes the loop after the MP moves on.
+      </div>
+      <div class="toc">
+        <div>1. Executive Summary</div>
+        <div>2. AI-Assisted Workflow</div>
+        <div>3. Prioritisation Algorithm</div>
+        <div>4. AI Prompts</div>
+        <div>5. Political Strategy Layer</div>
+        <div>6. Backend Operating Structure</div>
+        <div>7. Human-AI Decision Boundaries</div>
+        <div>8. POC Evidence and Scale-Up Plan</div>
+      </div>
+    </div>
+    <div class="footer-note">
+      POC reference: working React dashboard, synthetic constituency data, scoring engine, issue radar,
+      emerging leader detection, coverage map, time budget, and MP mobile briefing.
+    </div>
+  </section>
+
+  <h2>1. Executive Summary</h2>
+  <p>
+    The problem is a classic constrained-resource system: a parliamentary constituency produces thousands
+    of relationship and issue signals, but the MP can personally act on only a tiny fraction. The answer is
+    not to automate politics. The answer is to build a constituency operating system that uses AI to reduce
+    noise, detect timing, explain tradeoffs, and prepare the human team to make better political decisions.
+  </p>
+  <p>
+    Saathi divides the office into three loops. The <strong>signal loop</strong> captures contacts, grievances,
+    booth reports, community events, press mentions, opposition moves, and festival/calendar triggers. The
+    <strong>decision loop</strong> ranks contacts and issues using a transparent Political Priority Score (PPS)
+    plus human review. The <strong>execution loop</strong> turns the MP's 20 hours into calls, field visits,
+    delegation, follow-ups, and closure tracking.
+  </p>
+  <div class="callout">
+    <strong>What makes the system political:</strong> it does not merely rank people by influence. It balances
+    influence, relationship decay, unresolved reciprocity, under-covered geographies, community representation,
+    booth-level health, issue velocity, festival moments, opposition pressure, and the MP's real calendar.
+  </div>
+
+  <h2>2. AI-Assisted Workflow/System</h2>
+  <h3>Weekly rhythm</h3>
+  <ol>
+    <li><strong>Daily ingestion:</strong> office staff, field coordinators, booth workers, WhatsApp reports, grievance forms, local media, social media, and event calendars feed the system.</li>
+    <li><strong>Nightly scoring:</strong> the backend recomputes PPS for all contacts, clusters issue velocity, identifies neglected mandals, and flags emerging leaders.</li>
+    <li><strong>Morning war-room review:</strong> operators review the top recommendations, remove sensitive or wrong entries, add ground context, and approve the MP brief.</li>
+    <li><strong>MP briefing:</strong> the MP receives a short mobile view: top five calls, top three issues, one emerging leader, and the week's remaining time budget.</li>
+    <li><strong>Execution:</strong> calls, meetings, field visits, festival greetings, condolence visits, issue escalation, and delegation are logged with outcome and next action.</li>
+    <li><strong>Closure:</strong> every promise, escalation, and favour is assigned an owner and due date. The system does not count engagement as successful until the loop is closed.</li>
+  </ol>
+
+  <h3>Operating surfaces</h3>
+  <table>
+    <tr><th>Surface</th><th>Primary user</th><th>Purpose</th><th>AI contribution</th></tr>
+    <tr><td>Team dashboard</td><td>OSD, political secretary, data operator</td><td>Full control room for contacts, issues, coverage gaps, time allocation, and approval.</td><td>Ranking, summaries, clustering, duplicate detection, briefing drafts, anomaly alerts.</td></tr>
+    <tr><td>MP mobile brief</td><td>MP</td><td>Minimal daily action list that respects attention scarcity.</td><td>Plain-language "why today" brief and suggested action.</td></tr>
+    <tr><td>Field app/WhatsApp intake</td><td>Booth and mandal teams</td><td>Fast capture of local reports, events, grievance signals, and relationship notes.</td><td>Language normalization, issue tagging, sentiment/severity estimation, follow-up extraction.</td></tr>
+    <tr><td>Review queue</td><td>Human operators</td><td>Prevent blind automation; approve, reject, or edit AI outputs.</td><td>Confidence scores, conflict flags, missing-data warnings.</td></tr>
+  </table>
+
+  <h2>3. The Algorithm: Step-Wise Approach</h2>
+  <h3>Step 1: Build the constituency graph</h3>
+  <p>
+    Each contact is modeled as a node with role, geography, booth/mandal/assembly segment, community,
+    affinity, estimated reach, relationship tier, preferred channel, and history. Edges capture interactions,
+    family/community links, booth influence, local organisations, issue ownership, and reciprocity events.
+  </p>
+
+  <h3>Step 2: Normalize incoming signals</h3>
+  <p>
+    Raw inputs are converted into structured records: contact update, grievance, event, interaction, promise,
+    emerging-leader signal, opposition activity, media mention, or festival/social occasion. AI helps tag the
+    issue, location, urgency, owner, sentiment, and required follow-up, but humans verify sensitive labels.
+  </p>
+
+  <h3>Step 3: Compute Political Priority Score for every contact</h3>
+  <div class="formula">PPS = 100 * (
+  w1 * Influence
++ w2 * RelationshipDecay
++ w3 * RecentTrigger
++ w4 * ReciprocityDebt
++ w5 * StrategicValue
++ w6 * IssueVelocity
++ w7 * Affinity/Trust
++ w8 * BoothCriticality
++ w9 * CalendarMoment
++ w10 * OppositionPressure
+- lambda * RecentTouchPenalty
+)</div>
+  <table>
+    <tr><th>Component</th><th>Meaning</th><th>Reason it matters politically</th></tr>
+    <tr><td>Influence</td><td>Log-scaled reach multiplied by role weight.</td><td>High-reach leaders matter, but log scaling prevents the same elites from dominating.</td></tr>
+    <tr><td>Relationship decay</td><td>Days since meaningful contact, with faster decay for T1.</td><td>Important allies should not go cold.</td></tr>
+    <tr><td>Recent trigger</td><td>Grievance, event, life moment, conflict, pending follow-up.</td><td>Timing often matters more than static importance.</td></tr>
+    <tr><td>Reciprocity debt</td><td>Unacknowledged help given to the MP or office.</td><td>Politics runs on remembered respect. Unclosed debt weakens trust.</td></tr>
+    <tr><td>Strategic value</td><td>Under-covered geography or community in recent engagement.</td><td>Prevents the office from over-serving familiar networks.</td></tr>
+    <tr><td>Issue velocity</td><td>Acceleration of unresolved local issues.</td><td>Surfaces brewing crises before they become public anger.</td></tr>
+    <tr><td>Booth criticality</td><td>Swing booth, low organisation health, turnout risk, key local worker.</td><td>Connects relationship management to electoral machinery.</td></tr>
+    <tr><td>Calendar moment</td><td>Festival, caste/community gathering, death, wedding, local event.</td><td>Some engagements only work if done at the right social moment.</td></tr>
+    <tr><td>Opposition pressure</td><td>Opposition visit, narrative, mobilisation, or local rumour.</td><td>Helps the MP respond with presence, facts, or service delivery.</td></tr>
+  </table>
+
+  <h3>Step 4: Cluster issues by velocity, not only volume</h3>
+  <div class="formula">velocity_raw = (count_last_7_days - count_prior_7_days) / max(count_prior_7_days, 1)
+issue_heat = 0.45 * velocity + 0.30 * severity_mix + 0.25 * unresolved_ratio</div>
+  <p>
+    A small but fast-growing pension-delay cluster in one mandal can outrank a large but stable road complaint
+    cluster. This gives the office early warning, not just a backlog report.
+  </p>
+
+  <h3>Step 5: Allocate the 20-hour weekly time budget</h3>
+  <table>
+    <tr><th>Bucket</th><th>Typical allocation</th><th>Optimization rule</th></tr>
+    <tr><td>Direct calls</td><td>4 hours</td><td>High PPS, high urgency, short resolution path.</td></tr>
+    <tr><td>In-person meetings</td><td>5 hours</td><td>High influence, high reciprocity debt, sensitive community or booth issue.</td></tr>
+    <tr><td>Field visits</td><td>5 hours</td><td>Issue heat plus visible governance value.</td></tr>
+    <tr><td>Community/festival moments</td><td>3 hours</td><td>Calendar-triggered social legitimacy and representation.</td></tr>
+    <tr><td>Review and delegation</td><td>3 hours</td><td>Promises, escalations, emerging leaders, and unresolved critical cases.</td></tr>
+  </table>
+
+  <h3>Step 6: Human approval and learning loop</h3>
+  <p>
+    Every recommendation has an explanation: top drivers, evidence, suggested action, and risk flags. Operators
+    approve before the MP sees the final list. Outcomes feed back into the model: did the person answer, was the
+    meeting useful, did the issue close, did sentiment improve, and should the weights change?
+  </p>
+
+  <h2 class="page-break">4. AI Prompts Used</h2>
+  <h3>Prompt 1: Contact briefing for MP</h3>
+  <div class="prompt">You are an aide writing a 2-3 sentence briefing for an Indian Member of Parliament.
+Goal: explain why the MP should engage this contact today.
+Use only the facts provided. Be specific, respectful, and actionable.
+Lead with the strongest reason. Mention political context only if supported by evidence.
+End with one recommended action: call, WhatsApp, office follow-up, in-person visit, or delegation.
+Do not invent facts. Do not send any message on behalf of the MP.
+
+CONTACT:
+{{contact_profile}}
+
+SCORE DRIVERS:
+{{top_pps_drivers}}
+
+RECENT INTERACTIONS:
+{{last_interactions}}
+
+LOCAL ISSUES:
+{{local_issue_clusters}}
+
+RECIPROCITY LEDGER:
+{{unacknowledged_debts}}</div>
+
+  <h3>Prompt 2: Field report normalization</h3>
+  <div class="prompt">Convert the field report into structured data for human review.
+Return JSON only with:
+issue_type, mandal, village_or_ward, severity, people_affected_estimate,
+linked_contacts, required_follow_up, owner_suggestion, due_date_suggestion,
+confidence, and uncertainty_notes.
+
+Rules:
+- Preserve the original report text.
+- If caste/community, party affinity, or opposition claim is mentioned, mark it as sensitive_review_required.
+- If location or identity is uncertain, set confidence below 0.65.
+
+FIELD_REPORT:
+{{raw_text}}</div>
+
+  <h3>Prompt 3: Emerging leader evidence summary</h3>
+  <div class="prompt">Summarize why this person may be an emerging local leader.
+Use evidence only from verified signals.
+Separate signal strength from political recommendation.
+Output:
+1. Evidence summary
+2. What the field team should verify
+3. Suggested first engagement by MP or team
+4. Risks or reasons to wait
+
+CANDIDATE:
+{{candidate_profile}}
+
+SIGNALS:
+{{signals}}</div>
+
+  <h3>Prompt 4: Weekly strategy memo</h3>
+  <div class="prompt">Write a weekly constituency strategy memo for the MP office.
+Audience: MP, OSD, political secretary, field coordinators.
+Tone: concise, operational, non-fluffy.
+Sections:
+- This week's political risk
+- Top three issue clusters
+- Relationship gaps by geography/community
+- Booth or mandal watchlist
+- Emerging leaders to verify
+- Recommended MP time allocation
+- Decisions required from MP
+
+DATA:
+{{weekly_dashboard_payload}}</div>
+
+  <h2>5. Political Strategy Layer</h2>
+  <p>
+    The POC already proves that contacts, issues, leaders, and coverage can be scored. A stronger real-world
+    system adds a political strategy layer above the algorithm so the office is not merely efficient, but
+    strategically present.
+  </p>
+  <div class="two-col">
+    <div class="box">
+      <h3>Booth management</h3>
+      <ul>
+        <li>Map every important contact to booth, village/ward, mandal, and assembly segment.</li>
+        <li>Track booth health: active worker coverage, unresolved local complaints, turnout risk, factional friction.</li>
+        <li>Use PPS to identify which booth-level actors need MP attention versus field-team handling.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Community arithmetic</h3>
+      <ul>
+        <li>Track representation gaps across communities as a fairness and political-risk signal.</li>
+        <li>Compare actual engagement mix with constituency composition and recent event calendar.</li>
+        <li>Require human review for all sensitive community labels and never automate outreach solely on that basis.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Festival and social calendar</h3>
+      <ul>
+        <li>Preload festivals, local jatras, association meetings, weddings, funerals, anniversaries, and commemorations.</li>
+        <li>Generate a 30-day social-presence calendar with greeting, visit, call, and delegation suggestions.</li>
+        <li>Prioritize moments where absence would be noticed or presence would repair relationship decay.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Opposition tracking</h3>
+      <ul>
+        <li>Log opposition visits, narratives, local allegations, issue claims, and sudden mobilisation.</li>
+        <li>Connect each event to affected booths, communities, mandals, and issue categories.</li>
+        <li>Recommend factual response, service-delivery escalation, or MP presence, subject to human approval.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>6. Backend Operational Structure</h2>
+  <h3>Roles required</h3>
+  <table>
+    <tr><th>Role</th><th>Responsibility</th><th>Daily cadence</th></tr>
+    <tr><td>OSD / Chief of staff</td><td>Owns final prioritisation and political judgment.</td><td>Approves morning brief and weekly time budget.</td></tr>
+    <tr><td>Data operator</td><td>Maintains contacts, dedupes records, validates tags, closes data gaps.</td><td>Processes intake queue twice daily.</td></tr>
+    <tr><td>Field coordinator</td><td>Validates ground reports, emerging leaders, booth health, and local issues.</td><td>Confirms high-risk recommendations before MP action.</td></tr>
+    <tr><td>Grievance owner</td><td>Tracks service delivery escalation and closure.</td><td>Updates pending promises and due dates.</td></tr>
+    <tr><td>MP</td><td>Uses scarce attention for high-leverage calls, meetings, visits, and decisions.</td><td>Consumes approved brief; records outcomes through staff.</td></tr>
+  </table>
+
+  <h3>Technical backend</h3>
+  <ol>
+    <li><strong>Data store:</strong> PostgreSQL for contacts, interactions, issues, promises, events, booth metadata, and audit logs.</li>
+    <li><strong>Search and semantic layer:</strong> embeddings/vector index for similar grievances, duplicate issues, and historical context retrieval.</li>
+    <li><strong>Ingestion layer:</strong> forms, WhatsApp/field app, CSV import, manual entry, media monitoring, and calendar import.</li>
+    <li><strong>Scoring jobs:</strong> nightly batch for PPS, issue velocity, coverage gaps, emerging leaders, and stale promises.</li>
+    <li><strong>Realtime alerts:</strong> trigger when high-severity issue clusters spike, a T1 relationship goes cold, or a promise is overdue.</li>
+    <li><strong>LLM service:</strong> retrieval-augmented prompt templates with strict fact grounding, refusal to invent facts, and human approval gates.</li>
+    <li><strong>Auditability:</strong> every score shows evidence and top drivers; every AI output is stored with prompt, source data, reviewer, and final action.</li>
+  </ol>
+
+  <h2>7. Where AI Adds Value vs. Where Humans Decide</h2>
+  <table>
+    <tr><th>AI should do</th><th>Humans must decide</th></tr>
+    <tr><td>Summarize long interaction histories into a short MP-ready brief.</td><td>Whether the MP should personally engage or delegate.</td></tr>
+    <tr><td>Cluster grievances and detect acceleration by location and issue.</td><td>Political interpretation of whether a cluster is sensitive, factional, or misleading.</td></tr>
+    <tr><td>Rank contacts using transparent scores and cooldowns.</td><td>Final ordering of the MP's day, especially when relationships are delicate.</td></tr>
+    <tr><td>Detect stale promises, reciprocity debt, and neglected geographies.</td><td>What commitment the MP should make and whether it is feasible.</td></tr>
+    <tr><td>Draft greetings, call notes, and meeting briefs.</td><td>Approve language, tone, and whether any message should be sent.</td></tr>
+    <tr><td>Flag emerging leaders from bottom-up signals.</td><td>Verify reputation, factional alignment, and real local influence.</td></tr>
+  </table>
+
+  <h2>8. POC Evidence and Scale-Up Plan</h2>
+  <p>
+    The current POC demonstrates the core engine with synthetic Guntur constituency data. It includes a working
+    React dashboard, a scoring engine, issue radar, emerging leader detection, coverage map, time-budget module,
+    algorithm explanation, contact detail panels, and a mobile MP preview.
+  </p>
+  <table>
+    <tr><th>POC component</th><th>What it proves</th><th>Production extension</th></tr>
+    <tr><td>Political Priority Score</td><td>Contacts can be ranked with explainable drivers.</td><td>Add booth criticality, calendar moments, opposition pressure, and learned weights.</td></tr>
+    <tr><td>Issue Radar</td><td>Grievances can be clustered by issue and geography with heat/velocity.</td><td>Add live intake, deduplication, official escalation status, and SLA tracking.</td></tr>
+    <tr><td>Emerging Leaders</td><td>Bottom-up signals can surface new political actors.</td><td>Add field verification workflow and promotion/demotion history.</td></tr>
+    <tr><td>Coverage Map</td><td>Relationship attention can be tracked across mandals.</td><td>Extend to booth, village/ward, community, and assembly-segment coverage.</td></tr>
+    <tr><td>Time Budget</td><td>MP attention can be treated as a scarce portfolio.</td><td>Calendar integration, travel-time optimization, and weekly strategy approval.</td></tr>
+    <tr><td>MP View</td><td>The MP can receive a clean action brief instead of a dashboard dump.</td><td>WhatsApp/mobile app delivery with approval, audit, and outcome capture.</td></tr>
+  </table>
+
+  <h3>Scale-up milestones</h3>
+  <ol>
+    <li><strong>Month 1:</strong> import 30,000 contacts, clean duplicates, assign geography/booth ownership, define tiers and role multipliers.</li>
+    <li><strong>Month 2:</strong> launch office intake and daily brief workflow; start promise/reciprocity tracking; train operators.</li>
+    <li><strong>Month 3:</strong> add booth health, social calendar, field verification, opposition tracking, and weekly strategy memo.</li>
+    <li><strong>Month 4:</strong> tune weights using outcome data: answered calls, issue closure, sentiment improvement, field validation, and MP feedback.</li>
+  </ol>
+
+  <div class="callout">
+    <strong>Final answer:</strong> Saathi is not a CRM. It is an MP attention allocation system.
+    The algorithm finds leverage, AI writes and organizes the brief, the office verifies reality,
+    and the MP spends 20 hours where presence has the highest political and governance return.
+  </div>
+
+  <p class="footer-note">
+    Security note: production deployment must use synthetic/demo data for public demos, role-based access,
+    audit logs, encryption at rest, and backend-only API keys. No real contact data or political intelligence
+    should be embedded in frontend code or exported demos.
+  </p>
+</body>
+</html>
